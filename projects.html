@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DSGN Arts Studios | Projects</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <div class="brand">
+        <div class="brand-text">
+          <div class="brand-name">Dsgn Arts Studios</div>
+          <div class="brand-tag">Solution Driven...</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="projects.html">Projects</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="title">Projects</h1>
+        <p class="subtitle">
+          Click “View Details” to reveal more information. This is a JavaScript-driven interaction (toggle behavior).
+        </p>
+
+        <div class="grid">
+          <!-- Project 1 -->
+          <article class="card project">
+              <img src="images/project1.png" 
+                    alt="Brand Identity Design"
+                    class="project-img">
+            <div class="project-top">
+              <h2 class="card-title">Brand Identity Concept</h2>
+              <span class="badge">Branding</span>
+            </div>
+            <p class="muted">
+              A clean identity system designed for strong recognition across digital and print.
+            </p>
+
+            <button class="btn btn-small toggle-btn" data-target="p1">View Details</button>
+
+            <div class="project-details hidden" id="p1">
+              <ul class="list">
+                <li>Logo system and variations</li>
+                <li>Typography and color rules</li>
+                <li>Social media templates</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project">
+            <img src="images/project2.png" 
+                    alt="Event Flyer Series"
+                    class="project-img">
+            <div class="project-top">
+              <h2 class="card-title">Event Flyer Series</h2>
+              <span class="badge">Design</span>
+            </div>
+            <p class="muted">
+              A coordinated set of visuals built to maintain consistency across weekly promotions.
+            </p>
+
+            <button class="btn btn-small toggle-btn" data-target="p2">View Details</button>
+
+            <div class="project-details hidden" id="p2">
+              <ul class="list">
+                <li>Multiple flyer variants</li>
+                <li>Text-safe layout planning</li>
+                <li>Export for print and social</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project">
+            <img src="images/project3.png" 
+                    alt="Short Motion Promo"
+                    class="project-img">
+            <div class="project-top">
+              <h2 class="card-title">Short Motion Promo</h2>
+              <span class="badge">Motion</span>
+            </div>
+            <p class="muted">
+              A short animated promo built for reels, story ads, and digital screens.
+            </p>
+
+            <button class="btn btn-small toggle-btn" data-target="p3">View Details</button>
+
+            <div class="project-details hidden" id="p3">
+              <ul class="list">
+                <li>Animated text and transitions</li>
+                <li>Audio-safe pacing for social</li>
+                <li>Multiple aspect ratios</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="note">
+          NB: These services come with all stated deliverables under each category.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>© <span id="year"></span> DA Studios</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

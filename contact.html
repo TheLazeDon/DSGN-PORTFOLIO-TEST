@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DSGN Arts Studios | Contact</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <div class="brand">
+        <div class="brand-text">
+          <div class="brand-name">Dsgn Arts Studios</div>
+          <div class="brand-tag">Solution Driven...</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="projects.html">Projects</a>
+        <a class="nav-link active" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container contact-grid">
+        <div>
+          <h1 class="title">Contact</h1>
+          <p class="subtitle">
+            Fill the form. JavaScript will validate your input and show feedback without reloading the page.
+          </p>
+
+          <div class="card">
+            <h2 class="card-title">Details</h2>
+            <p class="muted">Nigeria</p>
+            <p class="muted">Phone: +234 809 351 3367</p>
+            <p class="muted">Email: artsbydsgn@gmail.com</p>
+            <p class="muted">Website: www.artsbydsgn.studio</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">Send a message</h2>
+
+          <form id="contactForm" novalidate>
+            <label class="label" for="name">Full Name</label>
+            <input class="input" id="name" name="name" type="text" placeholder="Your name" />
+
+            <label class="label" for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" placeholder="you@example.com" />
+
+            <label class="label" for="message">Message</label>
+            <textarea class="input textarea" id="message" name="message" rows="5" placeholder="What do you need?"></textarea>
+
+            <button class="btn" type="submit">Submit</button>
+
+            <div id="formMsg" class="form-msg" aria-live="polite"></div>
+          </form>
+
+          <div class="note">
+             NB: It takes 24-48 hours to get a response.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>© <span id="year"></span> DA Studios</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
